@@ -1,0 +1,17 @@
+{
+ "name": "sdet4_sparse_semi_detr",
+ "group": "P4_SEMI2D",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the 10 % supervised reference",
+ "metric": "val mAP at IoU 0.5 (3 classes)",
+ "value": 0.2988,
+ "chance": 0.2915,
+ "first10_loss": 2.36103,
+ "last10_loss": 0.13471,
+ "gpu_h": 0.614,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-29 19:24",
+ "notes": "Sparse Semi-DETR (Shehzadi et al. 2024): queries refined with high-resolution features of the teacher boxes, and a filter that keeps pseudo boxes by score and matching stability. Workshop: one-to-many stage as in Semi-DETR; class AP [0.562, 0.24, 0.095], reference [0.52, 0.222, 0.132]; 300 labelled / 2700 unlabelled images, 15000 steps, 760638 pseudo boxes, last thresholds [0.2, 0.2, 0.21]; peak VRAM 1.0 GiB; seed 777"
+}
